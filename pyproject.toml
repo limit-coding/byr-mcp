@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.28,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "byr-mcp"
+version = "0.2.0"
+description = "Local-first full-text search and read-only MCP server for the BYR BBS"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+keywords = ["byr", "bbs", "mcp", "claude", "codex", "search"]
+dependencies = [
+    "beautifulsoup4>=4.13,<5",
+    "defusedxml>=0.7.1,<1",
+    "httpx>=0.28.1,<1",
+    "keyring>=25.6,<27",
+    "mcp[cli]==2.1.1",
+    "pydantic>=2.12,<3",
+]
+
+[project.urls]
+Homepage = "https://github.com/limit-coding/byr-mcp"
+Repository = "https://github.com/limit-coding/byr-mcp"
+Issues = "https://github.com/limit-coding/byr-mcp/issues"
+
+[project.scripts]
+byr-mcp = "byr_mcp.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4,<10",
+    "pytest-cov>=6.2,<8",
+    "ruff>=0.12,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/byr_mcp"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]
+markers = [
+    "integration: makes low-frequency read-only requests to bbs.byr.cn",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002"]

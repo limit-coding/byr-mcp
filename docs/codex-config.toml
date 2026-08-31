@@ -1,0 +1,9 @@
+[mcp_servers.byr]
+command = "/Users/limit/.local/bin/uv"
+args = ["run", "--directory", "/Users/limit/byr-mcp", "byr-mcp"]
+startup_timeout_sec = 30
+tool_timeout_sec = 30
+enabled = true
+required = false
+enabled_tools = ["search_posts", "get_thread", "get_board", "get_top10", "get_index_status"]
+default_tools_approval_mode = "auto"

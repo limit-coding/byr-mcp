@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="gb2312" ?>
+<rss version="2.0">
+  <channel>
+    <title>北邮人论坛十大热门话题</title>
+    <lastBuildDate>Mon, 31 Aug 2026 04:29:01 GMT</lastBuildDate>
+    <item>
+      <title>测试主题</title>
+      <link>https://bbs.byr.cn/article/Test/12345</link>
+      <author>tester</author>
+      <pubDate>Mon, 31 Aug 2026 03:59:58 GMT</pubDate>
+      <description><![CDATA[发信人: tester (测试), 信区: Test<br/>标&nbsp;&nbsp;题: 测试主题<br/>发信站: 北邮人论坛 (Mon Aug 31 11:59:58 2026), 站内<br/><br/>第一行<br/>第二行<a href="/att/Test/12345/1">附件</a><br/>--<br/>※ 来源:·北邮人论坛·[FROM: 127.0.0.*]<br/>]]></description>
+    </item>
+  </channel>
+</rss>
